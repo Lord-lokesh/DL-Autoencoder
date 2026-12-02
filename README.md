@@ -31,9 +31,9 @@ Visualization and Analysis
 
 ## PROGRAM
 
-### Name:CHARUMATHI A
+### Name:Lokesh M
 
-### Register Number:212224230045
+### Register Number:212224230142
 
 ```python
 # Autoencoder for Image Denoising using PyTorch
